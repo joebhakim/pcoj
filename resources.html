@@ -3,99 +3,81 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Resources • Pediatric Center of Jackson</title>
-    <meta name="description" content="Hand-picked links to trusted pediatric health resources.">
-    <meta name="theme-color" content="#0f4c81">
+    <title>Resources • The Pediatric Center of Jackson</title>
+    <meta name="description" content="Useful links for general health, vaccines, nutrition, early development, CHIP, and WIC.">
+    <meta name="theme-color" content="#5ea6c9">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/site.css">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Resources • Pediatric Center of Jackson">
-    <meta property="og:description" content="Hand-picked links to trusted pediatric health resources.">
-    <meta property="og:image" content="assets/og-image-placeholder.png">
-    <meta property="og:url" content="https://example.com/">
+    <meta property="og:title" content="Resources • The Pediatric Center of Jackson">
+    <meta property="og:description" content="Useful links for general health, vaccines, nutrition, early development, CHIP, and WIC.">
+    <meta property="og:image" content="assets/og.png">
+    <meta property="og:url" content="https://example.com/resources.html">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Resources • Pediatric Center of Jackson">
-    <meta name="twitter:description" content="Hand-picked links to trusted pediatric health resources.">
-    <meta name="twitter:image" content="assets/og-image-placeholder.png">
 </head>
-<body>
+<body class="bg-sky">
   <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="Pediatric Center of Jackson Home">
-        <img src="assets/logo.svg" alt="" width="40" height="40" class="brand-mark">
-        <span class="brand-text">Pediatric Center of Jackson</span>
-      </a>
-      <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle menu">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about-us.html">About Us</a></li>
-          <li><a href="office-info.html">Office Info</a></li>
-          <li><a href="resources.html">Resources</a></li>
-        </ul>
+  <header class="masthead" role="banner" aria-label="Clinic masthead">
+    <div class="masthead__bg" aria-hidden="true"></div>
+    <div class="masthead__inner container">
+      <h1 class="masthead__title"><span>The Pediatric Center of Jackson</span></h1>
+      <nav class="tabs" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about-us.html">About Us</a>
+        <a href="office-info.html">Office Info</a>
+        <a href="resources.html" aria-current="page">Resources</a>
       </nav>
     </div>
   </header>
+<main id="main" class="container">
+  <section class="panel pastel-green center">
+    <p class="lede">See the following useful links for more information:</p>
+  </section>
 
-  <main id="main" class="container">
-    <header class="page-header">
-      <h1>Resources</h1>
-      <p class="lede">Trusted sources for pediatric health, safety, nutrition, and development.</p>
-    </header>
+  <section class="panel pastel-green center">
+    <h2>General Resources (start here!)</h2>
+    <p><a href="https://www.healthychildren.org/" target="_blank" rel="noopener">healthychildren.org</a></p>
+  </section>
 
-    <section class="stack" aria-labelledby="national-heading">
-      <h2 id="national-heading">National</h2>
-      <ul class="link-list">
-        <li><a href="https://www.healthychildren.org/" target="_blank" rel="noopener">HealthyChildren.org (American Academy of Pediatrics)</a></li>
-        <li><a href="https://www.cdc.gov/vaccines/index.html" target="_blank" rel="noopener">CDC: Vaccines</a></li>
-        <li><a href="https://www.choosemyplate.gov/" target="_blank" rel="noopener">ChooseMyPlate</a></li>
-      </ul>
-    </section>
+  <section class="panel pastel-pink center">
+    <h2>Vaccinations</h2>
+    <p>Schedule your child’s vaccines: <a href="https://www.cdc.gov/vaccines" target="_blank" rel="noopener">cdc.gov/vaccines</a></p>
+    <p>More information on vaccines and immunizations:</p>
+    <p><a href="https://www.aap.org" target="_blank" rel="noopener">American Academy of Pediatrics</a><br>
+       <a href="https://www.michigan.gov/mdhhs" target="_blank" rel="noopener">Michigan Department of Public Health</a></p>
+  </section>
 
-    <section class="stack" aria-labelledby="michigan-heading">
-      <h2 id="michigan-heading">Michigan</h2>
-      <ul class="link-list">
-        <li><a href="https://www.michigan.gov/mdhhs" target="_blank" rel="noopener">Michigan Department of Health &amp; Human Services</a></li>
-        <li><a href="https://www.jchd.org/" target="_blank" rel="noopener">Jackson County Health Department</a></li>
-        <li><a href="https://www.michigan.gov/mikidsmatter/early-on" target="_blank" rel="noopener">Early On Michigan</a></li>
-        <li><a href="https://www.wicagency.org/" target="_blank" rel="noopener">WIC Program</a></li>
-      </ul>
-    </section>
-  </main>
+  <section class="panel pastel-yellow center">
+    <h2>Nutrition</h2>
+    <p><a href="https://www.choosemyplate.gov/" target="_blank" rel="noopener">choosemyplate.gov</a></p>
+    <p>Eating well on a budget: <a href="https://www.choosemyplate.gov/budget" target="_blank" rel="noopener">choosemyplate.gov/budget</a></p>
+  </section>
+
+  <section class="panel pastel-green center">
+    <h2>Early Developmental Program</h2>
+    <p><a href="https://www.jchd.org/" target="_blank" rel="noopener">Jackson Early On Program</a></p>
+  </section>
+
+  <section class="panel pastel-pink center">
+    <h2>Children’s Health Insurance Program (CHIP)</h2>
+    <p><a href="https://www.medicaid.gov/chip" target="_blank" rel="noopener">medicaid.gov/chip</a></p>
+  </section>
+
+  <section class="panel pastel-yellow center">
+    <h2>Women Infants and Children Jackson county</h2>
+    <p><a href="https://www.wicagency.org/" target="_blank" rel="noopener">WIC Program website</a></p>
+  </section>
+</main>
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <section aria-labelledby="contact-heading">
-          <h2 id="contact-heading">Contact</h2>
-          <p><strong>Phone:</strong> <a href="tel:TODO-PHONE">TODO-PHONE</a></p>
-          <p><strong>Fax:</strong> <span>TODO-FAX</span></p>
-          <address>
-            <strong>Address</strong><br>
-            TODO Street<br>
-            TODO City, MI ZIP<br>
-            <a href="https://maps.google.com" target="_blank" rel="noopener">Open in Maps</a>
-          </address>
-        </section>
-        <section aria-labelledby="hours-heading">
-          <h2 id="hours-heading">Hours</h2>
-          <ul class="list-unstyled">
-            <li>Mon–Fri: <span>TODO</span></li>
-            <li>Sat: <span>TODO</span></li>
-            <li>Sun: <span>Closed</span></li>
-          </ul>
-        </section>
-        <section aria-labelledby="portal-heading">
-          <h2 id="portal-heading">Patient Portal</h2>
-          <p>Access lab results, visit summaries, and secure messaging.</p>
-          <p><a class="btn btn-outline" href="https://example-portal.example.org" target="_blank" rel="noopener">Open MyChart</a></p>
-        </section>
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <p>(517)-783-1779<br>1418 E Michigan Ave<br>Jackson, MI 49202</p>
       </div>
-      <p class="emergency">This website is not for emergencies. If you are experiencing a medical emergency, dial <strong>911</strong>.</p>
-      <p class="legal">&copy; <span id="year"></span> Pediatric Center of Jackson. All rights reserved.</p>
+      <div class="footer__right">
+        <p class="emergency"><span class="icon">✚</span> For Life‑Threatening<br>Emergencies Call 911</p>
+      </div>
     </div>
   </footer>
-  <script src="js/main.js" defer></script>
-
+  <script src="js/site.js" defer></script>
 </body>
 </html>

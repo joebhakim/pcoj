@@ -3,108 +3,98 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>About Us • Pediatric Center of Jackson</title>
+    <title>About Us • The Pediatric Center of Jackson</title>
     <meta name="description" content="Our mission, team, and recognitions.">
-    <meta name="theme-color" content="#0f4c81">
+    <meta name="theme-color" content="#5ea6c9">
     <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/site.css">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="About Us • Pediatric Center of Jackson">
+    <meta property="og:title" content="About Us • The Pediatric Center of Jackson">
     <meta property="og:description" content="Our mission, team, and recognitions.">
-    <meta property="og:image" content="assets/og-image-placeholder.png">
-    <meta property="og:url" content="https://example.com/">
+    <meta property="og:image" content="assets/og.png">
+    <meta property="og:url" content="https://example.com/about-us.html">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="About Us • Pediatric Center of Jackson">
-    <meta name="twitter:description" content="Our mission, team, and recognitions.">
-    <meta name="twitter:image" content="assets/og-image-placeholder.png">
 </head>
-<body>
+<body class="bg-sky">
   <a class="skip-link" href="#main">Skip to main content</a>
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="index.html" class="brand" aria-label="Pediatric Center of Jackson Home">
-        <img src="assets/logo.svg" alt="" width="40" height="40" class="brand-mark">
-        <span class="brand-text">Pediatric Center of Jackson</span>
-      </a>
-      <button class="menu-toggle" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle menu">Menu</button>
-      <nav id="site-nav" class="site-nav" aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="about-us.html">About Us</a></li>
-          <li><a href="office-info.html">Office Info</a></li>
-          <li><a href="resources.html">Resources</a></li>
-        </ul>
+  <header class="masthead" role="banner" aria-label="Clinic masthead">
+    <div class="masthead__bg" aria-hidden="true"></div>
+    <div class="masthead__inner container">
+      <h1 class="masthead__title"><span>The Pediatric Center of Jackson</span></h1>
+      <nav class="tabs" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about-us.html" aria-current="page">About Us</a>
+        <a href="office-info.html">Office Info</a>
+        <a href="resources.html">Resources</a>
       </nav>
     </div>
   </header>
+<main id="main" class="container">
+  <section class="panel pastel-green">
+    <h2 class="section-title">Our Mission</h2>
+    <div class="prose">
+      <!-- Paste your exact mission statement here -->
+      <p>Our mission is to provide excellent medical care in a family-centered medical home. We have embraced PCMH (Patient Centered Medical Home) accreditation firmly. We enjoy caring for newborns from their birth at the hospital until they are 21 years of age. We strive to build a relationship with the entire family because we believe that supporting parents is the way to raise healthy kids. Our philosophy is shared by all our staff from the physicians to the front desk.</p>
+      <p>We are committed to continuously educating ourselves so knowledge and compassion can meet to lead to excellent patient care.</p>
+    </div>
+  </section>
 
-  <main id="main" class="container">
-    <header class="page-header">
-      <h1>About Us</h1>
-      <p class="lede">Paste your clinic’s exact mission statement and team details here.</p>
-    </header>
+  <section class="panel pastel-yellow">
+    <h2 class="section-title">Our Team</h2>
+    <ul class="team">
+      <!-- Repeat li.team__row; photos are circular; rows alternate photo/text alignment automatically -->
+      <li class="team__row">
+        <img class="team__photo" src="assets/person1.jpg" alt="Headshot of Team Member">
+        <div class="team__bio">
+          <h3>Souha Hakim, Pediatrician</h3>
+          <p>I graduated from the Univ. of Aleppo in 1987. I did my pediatric residency in Paris, France and Toledo, Ohio, and I've been in practice for 20+ years!</p>
+        </div>
+      </li>
 
-    <section aria-labelledby="mission-heading" class="stack">
-      <h2 id="mission-heading">Our Mission</h2>
-      <p><!-- Paste the mission statement verbatim here. --></p>
-    </section>
+      <li class="team__row">
+        <img class="team__photo" src="assets/person2.jpg" alt="Headshot of Team Member">
+        <div class="team__bio">
+          <h3>Bilal Assi, M.D.</h3>
+          <p>Bilal is an M.D. who joined the practice in July 2024.</p>
+        </div>
+      </li>
 
-    <section aria-labelledby="team-heading" class="stack">
-      <h2 id="team-heading">Our Team</h2>
-      <ul class="team-grid">
-        <!-- Duplicate the li.block below for each clinician/staff member -->
-        <li class="person">
-          <img src="assets/placeholder-person.svg" alt="" width="96" height="96" class="avatar">
-          <div>
-            <h3 class="person-name">Name, Credentials</h3>
-            <p class="person-role">Title</p>
-            <p class="person-bio"><!-- Optional short bio (2–3 sentences). --></p>
-          </div>
-        </li>
-      </ul>
-    </section>
+      <li class="team__row">
+        <img class="team__photo" src="assets/person3.jpg" alt="Headshot of Team Member">
+        <div class="team__bio">
+          <h3>Emily Mattea, NP‑PhD</h3>
+          <p>Graduating from Michigan State University, she has always had a passion for working in pediatrics. She worked as a pediatric bedside nurse for 9 years before obtaining her doctorate as a Pediatric Nurse Practitioner from the University of Michigan. She joined Dr. Hakim’s practice in the Fall of 2023.</p>
+        </div>
+      </li>
 
-    <section aria-labelledby="awards-heading" class="stack">
-      <h2 id="awards-heading">Awards & Recognitions</h2>
-      <ul class="checklist">
-        <li><!-- e.g., Priority Health Recognition (year). --></li>
-        <li><!-- e.g., Angel Award (year). --></li>
-      </ul>
-    </section>
-  </main>
+      <!-- Add more rows as needed -->
+    </ul>
+  </section>
+
+  <section class="panel pastel-pink">
+    <h2 class="section-title">Awards</h2>
+    <div class="awards">
+      <figure class="award">
+        <img src="assets/award1.svg" alt="Early On Michigan logo">
+        <figcaption>Angel Award from Jackson County Early On Program</figcaption>
+      </figure>
+      <figure class="award">
+        <img src="assets/award2.svg" alt="Priority Health logo">
+        <figcaption>Priority Health Physician Quality Awards</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
   <footer class="site-footer">
-    <div class="container">
-      <div class="footer-grid">
-        <section aria-labelledby="contact-heading">
-          <h2 id="contact-heading">Contact</h2>
-          <p><strong>Phone:</strong> <a href="tel:TODO-PHONE">TODO-PHONE</a></p>
-          <p><strong>Fax:</strong> <span>TODO-FAX</span></p>
-          <address>
-            <strong>Address</strong><br>
-            TODO Street<br>
-            TODO City, MI ZIP<br>
-            <a href="https://maps.google.com" target="_blank" rel="noopener">Open in Maps</a>
-          </address>
-        </section>
-        <section aria-labelledby="hours-heading">
-          <h2 id="hours-heading">Hours</h2>
-          <ul class="list-unstyled">
-            <li>Mon–Fri: <span>TODO</span></li>
-            <li>Sat: <span>TODO</span></li>
-            <li>Sun: <span>Closed</span></li>
-          </ul>
-        </section>
-        <section aria-labelledby="portal-heading">
-          <h2 id="portal-heading">Patient Portal</h2>
-          <p>Access lab results, visit summaries, and secure messaging.</p>
-          <p><a class="btn btn-outline" href="https://example-portal.example.org" target="_blank" rel="noopener">Open MyChart</a></p>
-        </section>
+    <div class="container footer__inner">
+      <div class="footer__left">
+        <p>(517)-783-1779<br>1418 E Michigan Ave<br>Jackson, MI 49202</p>
       </div>
-      <p class="emergency">This website is not for emergencies. If you are experiencing a medical emergency, dial <strong>911</strong>.</p>
-      <p class="legal">&copy; <span id="year"></span> Pediatric Center of Jackson. All rights reserved.</p>
+      <div class="footer__right">
+        <p class="emergency"><span class="icon">✚</span> For Life‑Threatening<br>Emergencies Call 911</p>
+      </div>
     </div>
   </footer>
-  <script src="js/main.js" defer></script>
-
+  <script src="js/site.js" defer></script>
 </body>
 </html>
